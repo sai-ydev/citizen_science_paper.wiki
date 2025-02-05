@@ -1,1 +1,1 @@
-Welcome to the citizen_science_paper wiki!
+Welcome to the Purple Daisy Wiki!
